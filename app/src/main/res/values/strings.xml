@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ConnMonitor</string>
+
+    <!-- Titulos de la configuracion administrada (MDM) -->
+    <string name="cfg_server_url">URL del servidor</string>
+    <string name="cfg_device_id">ID del dispositivo</string>
+    <string name="cfg_device_token">Token del dispositivo</string>
+    <string name="cfg_send_interval">Intervalo de envío (segundos)</string>
+
+    <!-- Pantalla de diagnóstico -->
+    <string name="diag_title">Diagnóstico</string>
+    <string name="diag_config_ok">Configuración: completa</string>
+    <string name="diag_config_incomplete">Configuración: INCOMPLETA</string>
+    <string name="diag_device">ID del dispositivo: %1$s</string>
+    <string name="diag_interval">Intervalo de envío: %1$d s</string>
+    <string name="diag_pending">Eventos en cola: %1$d</string>
+    <string name="diag_insert_test">Insertar evento de prueba</string>
+
+    <!-- Servicio de monitoreo (Fase 2) -->
+    <string name="monitor_channel_name">Monitoreo de conectividad</string>
+    <string name="monitor_notification_title">ConnMonitor activo</string>
+    <string name="monitor_notification_text">Monitoreando la conectividad del equipo</string>
+
+    <!-- Diagnóstico (Fase 2) -->
+    <string name="common_yes">Sí</string>
+    <string name="common_no">No</string>
+    <string name="diag_service_running">Servicio: ACTIVO</string>
+    <string name="diag_service_stopped">Servicio: detenido</string>
+    <string name="diag_no_sample">Última muestra: ninguna todavía</string>
+    <string name="diag_last_sample">Última muestra: %1$s · %2$s · %3$s · %4$s</string>
+    <string name="diag_with_location">con ubicación</string>
+    <string name="diag_without_location">sin ubicación</string>
+    <string name="diag_perm_location">Permiso de ubicación: %1$s</string>
+    <string name="diag_perm_background">Ubicación en segundo plano: %1$s</string>
+    <string name="diag_perm_notifications">Notificaciones: %1$s</string>
+    <string name="diag_request_permissions">Solicitar permisos</string>
+    <string name="diag_open_settings">Abrir ajustes de la app</string>
+    <string name="diag_start_service">Iniciar servicio</string>
+    <string name="diag_stop_service">Detener servicio</string>
+</resources>

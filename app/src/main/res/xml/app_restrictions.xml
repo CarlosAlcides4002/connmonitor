@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<restrictions xmlns:android="http://schemas.android.com/apk/res/android">
+    <restriction
+        android:key="server_url"
+        android:title="@string/cfg_server_url"
+        android:restrictionType="string"
+        android:defaultValue="" />
+    <restriction
+        android:key="device_id"
+        android:title="@string/cfg_device_id"
+        android:restrictionType="string"
+        android:defaultValue="" />
+    <restriction
+        android:key="device_token"
+        android:title="@string/cfg_device_token"
+        android:restrictionType="string"
+        android:defaultValue="" />
+    <restriction
+        android:key="send_interval_seconds"
+        android:title="@string/cfg_send_interval"
+        android:restrictionType="integer"
+        android:defaultValue="60" />
+</restrictions>
